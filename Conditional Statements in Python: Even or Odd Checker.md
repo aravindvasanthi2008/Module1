@@ -20,11 +20,15 @@ else:
 
 ## Output
 RUN 1:
+
 Enter a number: 24
+
 EVEN
 
 RUN 2:
+
 Enter a number: 7
+
 ODD
 
 ## Result
